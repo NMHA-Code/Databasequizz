@@ -1,0 +1,554 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "fullName": "Nguyễn Văn A",
+      "email": "nguyen@example.com",
+      "password": "pass1234",
+      "token": "token_abc123"
+    },
+    {
+      "id": 2,
+      "fullName": "Trần Thị B",
+      "email": "b.tran@example.com",
+      "password": "mypassword",
+      "token": "token_def456"
+    },
+    {
+      "id": 3,
+      "fullName": "Lê Văn C",
+      "email": "c.le@example.com",
+      "password": "secure789",
+      "token": "token_ghi789"
+    },
+    {
+      "email": "asew@gmail.com",
+      "password": "asdawd",
+      "fullName": "asdas",
+      "token": "AAAAAAAAAA",
+      "id": 4
+    },
+    {
+      "email": "asdasd@gmail.com",
+      "password": "asdasd",
+      "fullName": "asdasd",
+      "token": "90gPKllKJu",
+      "id": 5
+    },
+    {
+      "email": "nguyenmauhaianh14082004@gmail.com",
+      "password": "loclipnhe",
+      "fullName": "Mau han quoc",
+      "token": "18jMQr4FCE",
+      "id": 6
+    },
+    {
+      "email": "yeulinh@gmai.com",
+      "password": "asdasds",
+      "fullName": "mau han quoc",
+      "token": "YDuFqn8t2y",
+      "id": 7
+    },
+    {
+      "email": "mauhaianh@gmail.com",
+      "password": "1234567890",
+      "fullName": "Mau hai anh",
+      "token": "VdjGcgsU8k",
+      "id": 8
+    },
+    {
+      "email": "hanquoc@gmail.com",
+      "password": "123456789",
+      "fullName": "Mau dz",
+      "token": "lPF9myyFtj",
+      "id": 9
+    },
+    {
+      "email": "mauhaianh123@gmail.com",
+      "password": "1234567890",
+      "fullName": "mauhaianh123",
+      "token": "8Nz5NzBPUS",
+      "id": 10
+    },
+    {
+      "email": "mau@gmail.com",
+      "password": "123456",
+      "fullName": "mauhaianh123",
+      "token": "lRPzBM2bGi",
+      "id": 11
+    },
+    {
+      "email": "asd@gmail.com",
+      "password": "123",
+      "fullName": "asdasd",
+      "token": "V9t55Ji1CQ",
+      "id": 12
+    },
+    {
+      "fullName": "ádasd",
+      "email": "asdas@gmail.com",
+      "password": "12312312",
+      "token": "mfwcfk2o4w7jllumhd",
+      "id": 13
+    },
+    {
+      "fullName": "mhauanh",
+      "email": "siu@gmail.com",
+      "password": "123456",
+      "token": "mfxpt98gn3msink1ey",
+      "id": 14
+    },
+    {
+      "fullName": "haianhmau",
+      "email": "haianh@gmail.com",
+      "password": "123456789",
+      "token": "mg69kjw4y7cznqgbbnl",
+      "id": 15
+    },
+    {
+      "fullName": "haianhmau",
+      "email": "haianh12@gmail.com",
+      "password": "1234567",
+      "token": "mg69pxg06057cgn9ytw",
+      "id": 16
+    },
+    {
+      "fullName": "dasd",
+      "email": "haianh123@gmail.com",
+      "password": "1234567",
+      "token": "mg69qix1qmlmg542wmp",
+      "id": 17
+    },
+    {
+      "fullName": "haianhamu",
+      "email": "haianh1234@gmail.com",
+      "password": "12345678",
+      "token": "mg69sv242gvven54vzu",
+      "id": 18
+    }
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "name": "JavaScript"
+    },
+    {
+      "id": 2,
+      "name": "HTML & CSS"
+    },
+    {
+      "id": 3,
+      "name": "React"
+    }
+  ],
+  "questions": [
+    {
+      "id": 101,
+      "topicId": 1,
+      "question": "JavaScript là ngôn ngữ chạy ở môi trường nào?",
+      "answers": [
+        "Trình duyệt web",
+        "Server (Node.js)",
+        "Cả hai",
+        "Không phải môi trường nào"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 102,
+      "topicId": 1,
+      "question": "Phương thức nào dùng để chuyển chuỗi thành số nguyên?",
+      "answers": [
+        "parseInt()",
+        "parseFloat()",
+        "Number()",
+        "toString()"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 103,
+      "topicId": 2,
+      "question": "Thẻ HTML nào dùng để chèn hình ảnh?",
+      "answers": [
+        "<img>",
+        "<picture>",
+        "<figure>",
+        "<image>"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 104,
+      "topicId": 2,
+      "question": "Thuộc tính CSS nào để căn giữa văn bản?",
+      "answers": [
+        "text-center",
+        "align: center",
+        "text-align: center",
+        "justify-content: center"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 105,
+      "topicId": 3,
+      "question": "Hook nào dùng để quản lý state trong React?",
+      "answers": [
+        "useEffect",
+        "useContext",
+        "useReducer",
+        "useState"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 106,
+      "topicId": 3,
+      "question": "Props trong React dùng để làm gì?",
+      "answers": [
+        "Lưu state nội bộ",
+        "Truyền dữ liệu từ cha xuống con",
+        "Gọi API",
+        "Định nghĩa router"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 107,
+      "topicId": 1,
+      "question": "Kết quả của biểu thức `typeof NaN` là gì?",
+      "answers": [
+        "\"number\"",
+        "\"NaN\"",
+        "\"undefined\"",
+        "\"object\""
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 108,
+      "topicId": 2,
+      "question": "Pseudo-class CSS nào áp dụng khi hover chuột vào phần tử?",
+      "answers": [
+        ":active",
+        ":hover",
+        ":focus",
+        ":visited"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 109,
+      "topicId": 3,
+      "question": "React component nào trả về nhiều hơn một thẻ cạnh nhau?",
+      "answers": [
+        "Fragment",
+        "Portal",
+        "Context",
+        "Memo"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 110,
+      "topicId": 1,
+      "question": "Trong JS, `===` khác `==` ở điểm nào?",
+      "answers": [
+        "So sánh giá trị và kiểu dữ liệu",
+        "Chỉ so sánh giá trị",
+        "Chỉ so sánh kiểu dữ liệu",
+        "Không khác gì"
+      ],
+      "correctAnswer": 0
+    }
+  ],
+  "userAnswers": [
+    {
+      "id": 1001,
+      "userId": 1,
+      "topicId": 1,
+      "answers": [
+        {
+          "questionId": 101,
+          "answer": 1
+        },
+        {
+          "questionId": 102,
+          "answer": 0
+        },
+        {
+          "questionId": 107,
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 1002,
+      "userId": 2,
+      "topicId": 2,
+      "answers": [
+        {
+          "questionId": 103,
+          "answer": 0
+        },
+        {
+          "questionId": 104,
+          "answer": 2
+        },
+        {
+          "questionId": 108,
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": 1003,
+      "userId": 3,
+      "topicId": 3,
+      "answers": [
+        {
+          "questionId": 105,
+          "answer": 3
+        },
+        {
+          "questionId": 106,
+          "answer": 1
+        },
+        {
+          "questionId": 109,
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "userId": 8,
+      "topicId": 2,
+      "answers": [
+        {
+          "questionId": 103,
+          "answer": 2
+        },
+        {
+          "questionId": 104,
+          "answer": 1
+        },
+        {
+          "questionId": 108,
+          "answer": 1
+        }
+      ],
+      "id": 1007
+    },
+    {
+      "userId": 7,
+      "topicId": 2,
+      "answers": [
+        {
+          "questionId": 103,
+          "answer": 2
+        },
+        {
+          "questionId": 104,
+          "answer": 0
+        },
+        {
+          "questionId": 108,
+          "answer": 0
+        }
+      ],
+      "id": 1008
+    },
+    {
+      "userId": 9,
+      "topicId": 1,
+      "answers": [
+        {
+          "questionId": "101",
+          "answer": 0
+        },
+        {
+          "questionId": "102",
+          "answer": 1
+        },
+        {
+          "questionId": "107",
+          "answer": 2
+        },
+        {
+          "questionId": "110",
+          "answer": 1
+        }
+      ],
+      "id": 1009
+    },
+    {
+      "userId": 9,
+      "topicId": 2,
+      "answers": [
+        {
+          "questionId": "103",
+          "answer": 2
+        },
+        {
+          "questionId": "104",
+          "answer": 1
+        },
+        {
+          "questionId": "108",
+          "answer": 2
+        }
+      ],
+      "id": 1010
+    },
+    {
+      "userId": 12,
+      "topicId": 2,
+      "answers": [
+        {
+          "questionId": "103",
+          "answer": 1
+        },
+        {
+          "questionId": "104",
+          "answer": 1
+        },
+        {
+          "questionId": "108",
+          "answer": 1
+        }
+      ],
+      "id": 1011
+    },
+    {
+      "userId": 12,
+      "topicId": 3,
+      "answers": [
+        {
+          "questionId": "105",
+          "answer": 1
+        },
+        {
+          "questionId": "106",
+          "answer": 2
+        },
+        {
+          "questionId": "109",
+          "answer": 0
+        }
+      ],
+      "id": 1012
+    },
+    {
+      "userId": 14,
+      "topicId": 1,
+      "answers": [
+        {
+          "questionId": 101,
+          "answer": 1
+        },
+        {
+          "questionId": 102,
+          "answer": 2
+        },
+        {
+          "questionId": 107,
+          "answer": 1
+        },
+        {
+          "questionId": 110,
+          "answer": 1
+        }
+      ],
+      "id": 1013
+    },
+    {
+      "userId": 14,
+      "topicId": 2,
+      "answers": [
+        {
+          "questionId": 103,
+          "answer": 1
+        },
+        {
+          "questionId": 104,
+          "answer": 0
+        },
+        {
+          "questionId": 108,
+          "answer": 2
+        }
+      ],
+      "id": 1014
+    },
+    {
+      "userId": 14,
+      "topicId": 1,
+      "answers": [
+        {
+          "questionId": 101,
+          "answer": 2
+        },
+        {
+          "questionId": 102,
+          "answer": 0
+        },
+        {
+          "questionId": 107,
+          "answer": 2
+        },
+        {
+          "questionId": 110,
+          "answer": 2
+        }
+      ],
+      "id": 1015
+    },
+    {
+      "userId": 1,
+      "topicId": 1,
+      "answers": [
+        {
+          "questionId": 101,
+          "answer": 3
+        },
+        {
+          "questionId": 102,
+          "answer": 0
+        },
+        {
+          "questionId": 107,
+          "answer": 0
+        },
+        {
+          "questionId": 110,
+          "answer": 2
+        }
+      ],
+      "id": 1016
+    },
+    {
+      "userId": 1,
+      "topicId": 1,
+      "answers": [
+        {
+          "questionId": 101,
+          "answer": 0
+        },
+        {
+          "questionId": 102,
+          "answer": 1
+        },
+        {
+          "questionId": 107,
+          "answer": 2
+        },
+        {
+          "questionId": 110,
+          "answer": 0
+        }
+      ],
+      "id": 1017
+    }
+  ]
+}
